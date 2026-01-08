@@ -1,6 +1,6 @@
 module github.com/buildkite/agent/v3
 
-go 1.22.6
+go 1.23.0
 
 require (
 	cloud.google.com/go/compute/metadata v0.5.2
@@ -51,7 +51,7 @@ require (
 	golang.org/x/crypto v0.28.0
 	golang.org/x/exp v0.0.0-20231108232855-2478ac86f678
 	golang.org/x/net v0.30.0
-	golang.org/x/oauth2 v0.23.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sys v0.26.0
 	golang.org/x/term v0.25.0
 	google.golang.org/api v0.200.0
